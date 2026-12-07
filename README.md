@@ -35,13 +35,14 @@ No subscriptions, no accounts, and no internet connection required—everything 
 ### TV Marquee Extras (Welcome Banner, Sponsors & QR Setup)
 | Welcome Banner | Sponsor Display | Printable QR Code |
 | :---: | :---: | :---: |
-| ![Welcome Banner](welcome_banner.png) | ![Sponsors](sponsors.png) | ![QR Code Print](<qr code print.png>) |
+| ![Welcome Banner](welcome_banner.png) | ![Sponsors](sponsors.png) | ![QR Code Print](qr_code_print.png) |
 
 ### Two-Stage Winner Screens (TV & Phone)
 | Clear Your Boards (Next Game) | Do Not Clear Boards (2nd Winner) |
 | :---: | :---: |
 | ![Winner Clear Boards](<winner clear.png>) | ![Winner Keep Boards](<winner gook keep paying.png>) |
 | ![Phone Winner Clear](Phone_Winner_Clear_Your_Cards.png) | ![Phone Winner Keep](Phone_Winner_Keep_Playing.png) |
+
 
 ---
 
